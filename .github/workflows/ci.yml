@@ -22,7 +22,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install pytest MetaTrader5 fastapi uvicorn
       
-      - name:       - name: Security scan (dependencies)
+      - name: Security scan (dependencies)
         run: |
           pip install pip-audit
           pip-audit
@@ -39,4 +39,3 @@ jobs:
       - name: Run security audit
         run: |
           python tools/security_audit.py || true
-
